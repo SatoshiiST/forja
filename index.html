@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="description" content="Conheça a Forja Clube de Treino em Batatais. Confira avisos, planos, horários, equipe e localização.">
+  <title>Forja · Clube de Treino</title>
+  <link rel="icon" type="image/png" href="assets/forja-icon.png">
+  <link rel="preload" as="image" href="assets/hero-academia.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="inicio" aria-hidden="true"></div>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Forja Clube de Treino, início">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-text"><strong>FORJA</strong><small>CLUBE DE TREINO</small></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav id="menu" class="nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#mural">Mural</a>
+        <a href="#planos">Planos</a>
+        <a href="#horarios">Horários</a>
+        <a href="#endereco">Endereço</a>
+      </nav>
+      <a class="button button--outline header-cta" href="#planos">Começar a treinar</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="assets/hero-academia.png" alt="" width="736" height="1308" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-in"><span class="signal"></span> Academia · Musculação &amp; funcional</p>
+          <h1 id="hero-title"><span class="hero-line"><span>Força se</span></span><span class="hero-line hero-line--outline"><span>constrói.</span></span></h1>
+          <p class="hero-description hero-in">Treino de verdade, com estrutura completa e profissionais em todos os turnos.</p>
+          <div class="hero-actions hero-in">
+            <a class="button button--accent" href="#planos"><span class="slide-text">Ver planos</span></a>
+            <a class="hero-link" href="#horarios">Consultar horários</a>
+          </div>
+        </div>
+        <div class="hero-bottom hero-in">
+          <a class="scroll-link" href="#mural"><span class="scroll-mouse" aria-hidden="true"></span>Explore a Forja</a>
+          <span class="hero-stamp"><span aria-hidden="true"></span> Musculação <b>+</b> Funcional</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section news" id="mural" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow"><span class="signal"></span> Na Forja</p>
+          <h2 id="news-title">Dentro da <em>Forja.</em></h2>
+        </div>
+        <div class="news-grid">
+          <div class="stories" data-reveal>
+            <div class="subheading"><h3>Stories</h3><span>4 publicações</span></div>
+            <div class="story-grid" aria-label="Stories da academia">
+              <button class="story" type="button" data-story="0" style="--order:0"><img src="assets/story-1.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Bastidores</span></button>
+              <button class="story" type="button" data-story="1" style="--order:1"><img src="assets/story-2.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Funcional</span></button>
+              <button class="story" type="button" data-story="2" style="--order:2"><img src="assets/story-3.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Estrutura</span></button>
+              <button class="story" type="button" data-story="3" style="--order:3"><img src="assets/story-4.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Equipe</span></button>
+            </div>
+          </div>
+          <aside class="notice-board" aria-labelledby="notice-title" data-reveal>
+            <div class="subheading"><h3 id="notice-title">Mural de avisos</h3></div>
+            <div class="notice-list">
+              <article class="notice"><span class="notice-icon" aria-hidden="true"><span class="icon icon-calendar"></span></span><div><p class="notice-type">Funcionamento</p><h4>Sábado também é dia de treino</h4><p>Salão aberto das 8h às 14h.</p></div></article>
+              <article class="notice"><span class="notice-icon" aria-hidden="true"><span class="icon icon-bolt"></span></span><div><p class="notice-type">Aulas</p><h4>Funcional às terças e quintas</h4><p>Encontre a turma das 19h na grade.</p></div></article>
+              <article class="notice"><span class="notice-icon" aria-hidden="true"><span class="icon icon-check"></span></span><div><p class="notice-type">Primeira visita</p><h4>Avaliação física na recepção</h4><p>Converse com a equipe para agendar.</p></div></article>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section plans" id="planos" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="section-heading section-heading--split" data-reveal>
+          <div><p class="eyebrow"><span class="signal"></span> Planos</p><h2 id="plans-title">Treine no <em>seu ritmo.</em></h2></div>
+          <p>Escolha a duração do seu plano. Todos incluem acesso à musculação, ao funcional e à orientação da equipe.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card" data-reveal style="--order:0">
+            <p class="plan-period">1 mês de acesso</p><h3>Mensal</h3>
+            <p class="plan-price"><span>R$</span> 119<span class="plan-cents">,90</span></p>
+            <p class="plan-detail">R$ 119,90 no primeiro mês</p>
+            <ul><li>Musculação e aulas de funcional</li><li>Orientação no salão</li><li>Acesso a todos os turnos</li></ul>
+            <button class="button button--outline" type="button" data-plan="mensal"><span class="slide-text">Ver plano mensal</span></button>
+          </article>
+          <article class="plan-card plan-card--featured" data-reveal style="--order:1">
+            <p class="plan-period">3 meses de acesso</p><h3>Trimestral</h3>
+            <p class="plan-price"><span>R$</span> 99<span class="plan-cents">,90</span></p>
+            <p class="plan-detail">Por mês · R$ 299,70 no período</p>
+            <ul><li>Musculação e aulas de funcional</li><li>Orientação no salão</li><li>Acesso a todos os turnos</li></ul>
+            <button class="button button--accent" type="button" data-plan="trimestral"><span class="slide-text">Ver plano trimestral</span></button>
+          </article>
+          <article class="plan-card" data-reveal style="--order:2">
+            <p class="plan-period">6 meses de acesso</p><h3>Semestral</h3>
+            <p class="plan-price"><span>R$</span> 89<span class="plan-cents">,90</span></p>
+            <p class="plan-detail">Por mês · R$ 539,40 no período</p>
+            <ul><li>Musculação e aulas de funcional</li><li>Orientação no salão</li><li>Acesso a todos os turnos</li></ul>
+            <button class="button button--outline" type="button" data-plan="semestral"><span class="slide-text">Ver plano semestral</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section schedule" id="horarios" aria-labelledby="schedule-title">
+      <img class="schedule-photo" src="assets/horarios-academia.png" alt="" width="736" height="1363" loading="lazy" decoding="async">
+      <div class="container">
+        <div class="section-heading section-heading--split" data-reveal>
+          <div><p class="eyebrow"><span class="signal"></span> Horários &amp; equipe</p><h2 id="schedule-title">Seu horário <em>de treino.</em></h2></div>
+          <p>Selecione um dia para ver os horários de funcionamento e quem acompanha cada turno.</p>
+        </div>
+        <div class="schedule-panel" data-reveal>
+          <div class="schedule-top"><strong>Grade semanal</strong><p><span class="signal"></span> <span id="day-hours">6h às 22h</span></p></div>
+          <div class="day-tabs" role="tablist" aria-label="Dias da semana">
+            <span class="tab-highlight" aria-hidden="true"></span>
+            <button type="button" role="tab" aria-selected="true" aria-controls="schedule-content" id="tab-0" data-day="0"><span>Segunda</span><span>Seg</span></button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="schedule-content" id="tab-1" data-day="1" tabindex="-1"><span>Terça</span><span>Ter</span></button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="schedule-content" id="tab-2" data-day="2" tabindex="-1"><span>Quarta</span><span>Qua</span></button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="schedule-content" id="tab-3" data-day="3" tabindex="-1"><span>Quinta</span><span>Qui</span></button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="schedule-content" id="tab-4" data-day="4" tabindex="-1"><span>Sexta</span><span>Sex</span></button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="schedule-content" id="tab-5" data-day="5" tabindex="-1"><span>Sábado</span><span>Sáb</span></button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="schedule-content" id="tab-6" data-day="6" tabindex="-1"><span>Domingo</span><span>Dom</span></button>
+          </div>
+          <div class="schedule-content" id="schedule-content" role="tabpanel" aria-labelledby="tab-0" tabindex="0">
+            <div class="schedule-row schedule-row--head"><span>Turno</span><span>Horário</span><span>Profissional</span></div>
+            <div id="schedule-rows">
+              <div class="schedule-row"><strong>Manhã</strong><span>06:00 – 12:00</span><span><strong>Marina Costa</strong><small>Musculação</small></span></div>
+              <div class="schedule-row"><strong>Tarde</strong><span>12:00 – 17:00</span><span><strong>Diego Almeida</strong><small>Musculação</small></span></div>
+              <div class="schedule-row"><strong>Noite</strong><span>17:00 – 22:00</span><span><strong>Renata Lima</strong><small>Musculação</small></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="schedule-note" data-reveal>Seg a sex · 6h–22h <span>Sáb · 8h–14h</span> Dom · Fechado</p>
+      </div>
+    </section>
+    <section class="section location" id="endereco" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow"><span class="signal"></span> Localização</p>
+          <h2 id="location-title">Onde <em>estamos.</em></h2>
+        </div>
+        <div class="location-card" data-reveal>
+          <div class="location-address">
+            <span class="location-icon" aria-hidden="true"></span>
+            <div>
+              <h3>Forja Clube de Treino</h3>
+              <address>Rua Exemplo, 100 · Centro<br>Batatais · SP</address>
+              <p>Endereço ilustrativo.</p>
+            </div>
+          </div>
+          <a class="button button--outline" href="#horarios">Consultar horários</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="brand" aria-label="Forja Clube de Treino, voltar ao início" data-reveal><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-text"><strong>FORJA</strong><small>CLUBE DE TREINO</small></span></a>
+      <p data-reveal>Site demonstrativo. Valores, horários, equipe e endereço ilustrativos.</p>
+      <a class="back-top" href="#inicio" data-reveal>Voltar ao início</a>
+    </div>
+  </footer>
+
+  <dialog id="story-viewer" class="story-dialog" aria-labelledby="story-title">
+    <div class="story-frame">
+      <img id="story-photo" alt="">
+      <div class="story-overlay"></div>
+      <div class="story-top">
+        <div id="story-progress" class="story-progress" aria-hidden="true"></div>
+        <div class="story-toolbar"><span>FORJA</span><div><button type="button" id="story-pause" aria-label="Pausar stories" aria-pressed="false">Ⅱ</button><button type="button" id="story-close" aria-label="Fechar stories" autofocus>×</button></div></div>
+      </div>
+      <button class="story-control story-control--prev" type="button" aria-label="Story anterior">‹</button>
+      <button class="story-control story-control--next" type="button" aria-label="Próximo story">›</button>
+      <div class="story-caption" aria-live="polite"><h2 id="story-title"></h2></div>
+    </div>
+  </dialog>
+
+  <dialog id="plan-viewer" class="plan-dialog" aria-labelledby="plan-title">
+    <div class="plan-dialog-content">
+      <button class="plan-close" type="button" aria-label="Fechar detalhes do plano" autofocus>×</button>
+      <p class="eyebrow"><span class="signal"></span> Planos Forja</p>
+      <h2 id="plan-title"></h2>
+      <p id="plan-summary"></p>
+      <p>Musculação, aulas de funcional e orientação no salão em todos os turnos de funcionamento.</p>
+      <a href="#horarios" class="button button--accent" id="plan-schedule">Consultar horários</a>
+    </div>
+  </dialog>
+</body>
+</html>
