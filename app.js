@@ -5,6 +5,7 @@ const menuButton = document.querySelector(".menu-toggle");
 const menu = document.querySelector(".nav");
 const navigation = [...menu.querySelectorAll("a")];
 const header = document.querySelector(".header");
+const mobileNavigation = window.matchMedia("(max-width: 760px)");
 
 function toggleMenu(open) {
   menuButton.setAttribute("aria-expanded", open);
@@ -16,6 +17,12 @@ menuButton.addEventListener("click", () => {
   toggleMenu(menuButton.getAttribute("aria-expanded") !== "true");
 });
 navigation.forEach((link) => link.addEventListener("click", () => toggleMenu(false)));
+mobileNavigation.addEventListener("change", () => toggleMenu(false));
+document.addEventListener("click", (event) => {
+  if (menuButton.getAttribute("aria-expanded") === "true" && !header.contains(event.target)) {
+    toggleMenu(false);
+  }
+});
 document.querySelectorAll('a[href="#inicio"]').forEach((link) => {
   link.addEventListener("click", (event) => {
     if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;

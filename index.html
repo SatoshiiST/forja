@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0d0d">
-  <meta name="description" content="Conheça a Forja Clube de Treino em Batatais. Confira avisos, planos, horários, equipe e localização.">
+  <meta name="description" content="Conheça a Forja Clube de Treino em Batatais. Veja as opções de musculação, cardio, funcional e FitDance, além de planos e horários.">
   <title>Forja · Clube de Treino</title>
   <link rel="icon" type="image/png" href="assets/forja-icon.png">
   <link rel="preload" as="image" href="assets/hero-academia.png">
@@ -23,12 +23,13 @@
       <button type="button" class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
       <nav id="menu" class="nav" aria-label="Navegação principal">
         <a href="#inicio" aria-current="location">Início</a>
+        <a href="#modalidades">Modalidades</a>
         <a href="#mural">Mural</a>
         <a href="#planos">Planos</a>
         <a href="#horarios">Horários</a>
         <a href="#endereco">Endereço</a>
       </nav>
-      <a class="button button--outline header-cta" href="#planos">Começar a treinar</a>
+      <a class="button button--outline header-cta" href="#planos"><span class="header-cta-label">Começar a treinar</span><span class="header-cta-compact">Planos</span></a>
     </div>
   </header>
 
@@ -47,8 +48,42 @@
           </div>
         </div>
         <div class="hero-bottom hero-in">
-          <a class="scroll-link" href="#mural"><span class="scroll-mouse" aria-hidden="true"></span>Explore a Forja</a>
-          <span class="hero-stamp"><span aria-hidden="true"></span> Musculação <b>+</b> Funcional</span>
+          <a class="scroll-link" href="#modalidades"><span class="scroll-mouse" aria-hidden="true"></span>Conheça as modalidades</a>
+          <span class="hero-stamp"><span aria-hidden="true"></span> Batatais <b>·</b> SP</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section activities" id="modalidades" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-heading section-heading--split" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="signal"></span> Modalidades</p>
+            <h2 id="activities-title">Quatro formas <em>de treinar.</em></h2>
+          </div>
+          <p>Escolha o que combina com seu objetivo ou combine as modalidades ao longo da semana.</p>
+        </div>
+        <div class="activity-grid">
+          <article class="activity-card" data-reveal style="--order:0">
+            <span class="activity-symbol" aria-hidden="true"><span class="icon activity-icon--weights"></span></span>
+            <h3>Musculação</h3>
+            <p>Exercícios com pesos livres e aparelhos para desenvolver força e resistência muscular. A carga e as repetições podem evoluir conforme o seu treino.</p>
+          </article>
+          <article class="activity-card" data-reveal style="--order:1">
+            <span class="activity-symbol" aria-hidden="true"><span class="icon activity-icon--pulse"></span></span>
+            <h3>Cardio</h3>
+            <p>Treinos aeróbicos, como caminhada na esteira e exercícios no elíptico, para trabalhar o fôlego. Você pode ajustar o ritmo e a duração ao seu nível.</p>
+          </article>
+          <article class="activity-card" data-reveal style="--order:2">
+            <span class="activity-symbol" aria-hidden="true"><span class="icon icon-bolt"></span></span>
+            <h3>Funcional</h3>
+            <p>Circuitos com movimentos como agachar, empurrar e puxar. As sequências combinam força, coordenação e equilíbrio e podem ser adaptadas ao seu nível.</p>
+          </article>
+          <article class="activity-card" data-reveal style="--order:3">
+            <span class="activity-symbol activity-symbol--music" aria-hidden="true">♫</span>
+            <h3>FitDance</h3>
+            <p>Aula coletiva de dança com coreografias guiadas e ritmos variados. Dá para aprender os passos no seu ritmo enquanto trabalha o condicionamento. Consulte a equipe sobre turmas.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -62,7 +97,7 @@
         <div class="news-grid">
           <div class="stories" data-reveal>
             <div class="subheading"><h3>Stories</h3><span>4 publicações</span></div>
-            <div class="story-grid" aria-label="Stories da academia">
+            <div class="story-grid" role="group" aria-label="Stories da academia">
               <button class="story" type="button" data-story="0" style="--order:0"><img src="assets/story-1.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Bastidores</span></button>
               <button class="story" type="button" data-story="1" style="--order:1"><img src="assets/story-2.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Funcional</span></button>
               <button class="story" type="button" data-story="2" style="--order:2"><img src="assets/story-3.jpg" alt="" loading="lazy" width="360" height="560"><span class="story-play" aria-hidden="true"></span><span class="story-label">Estrutura</span></button>
